@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none">
+  <rect width="192" height="192" rx="56" fill="#042f2e"/>
+  <rect x="18" y="18" width="156" height="156" rx="44" fill="url(#mawidGradient)"/>
+  <path d="M46 134V58h24l26 35 26-35h24v76h-24V93l-26 32-26-32v41H46Z" fill="#f8fafc"/>
+  <circle cx="146" cy="46" r="18" fill="#f59e0b"/>
+  <defs>
+    <linearGradient id="mawidGradient" x1="24" y1="20" x2="168" y2="172" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+</svg>

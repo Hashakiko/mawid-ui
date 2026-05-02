@@ -1,0 +1,1025 @@
+{
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "loading": "Loading",
+    "offline": "You are offline. Mawid will show cached calendar and client data when available.",
+    "error": "Something went wrong",
+    "toggleToEnglish": "EN",
+    "toggleToArabic": "Arabic",
+    "brandArabic": "موعد",
+    "brandEnglish": "Mawid"
+  },
+  "auth": {
+    "enterEmail": "Enter email address",
+    "enterOtp": "Enter verification code",
+    "loginTitle": "Login",
+    "loginSubtitle": "Fast email access for Lebanese business owners with a simple and secure flow.",
+    "emailPlaceholder": "owner@example.com",
+    "continue": "Send code",
+    "sideEyebrow": "Email Login",
+    "emailHelp": "Enter the owner email address and we will send a 6-digit verification code.",
+    "otpHelp": "Enter the 6-digit code you received by email to finish signing in.",
+    "supportText": "Your email is used to create or access your owner account. Business phone stays available for customer communication.",
+    "emailHint": "Use the email address you want to use for owner sign-in.",
+    "sendingCode": "Sending code...",
+    "verifyingCode": "Verifying code...",
+    "codeSentTo": "We sent the code to {{email}}",
+    "mockCodeLabel": "Current test code: {{code}}",
+    "resendCode": "Resend code",
+    "resendIn": "Resend in {{seconds}}s",
+    "changeEmail": "Change email",
+    "errors": {
+      "invalidEmail": "Please enter a valid email address.",
+      "apiUnavailable": "The API is not running on localhost:3000. Start the backend and try again.",
+      "sendFailed": "We could not send the verification code right now. Please try again.",
+      "verifyFailed": "We could not verify the code. Please try again."
+    }
+  },
+  "booking": {
+    "selectService": "Select service",
+    "selectStaff": "Select staff",
+    "selectTime": "Select time",
+    "confirmBooking": "Confirm booking"
+  },
+  "publicBooking": {
+    "loading": "Loading booking page...",
+    "loadingSlots": "Checking available times...",
+    "eyebrow": "Online booking",
+    "hero": "Choose the service, pick the right specialist, and confirm your appointment in a few quick steps.",
+    "title": "Book your appointment",
+    "progressTitle": "Booking steps",
+    "steps": {
+      "step1": "1. Service",
+      "step2": "2. Staff",
+      "step3": "3. Date and time",
+      "step4": "4. Your details"
+    },
+    "stageTitles": {
+      "step1": "Choose the service that fits you",
+      "step2": "Choose your preferred team member",
+      "step3": "Pick the day and the right time",
+      "step4": "Confirm your details"
+    },
+    "stageDescriptions": {
+      "step1": "Every service card shows the duration and the price in both USD and LBP so the choice is clear.",
+      "step2": "Choose a specific staff member, or let Mawid pick the first available team member for you.",
+      "step3": "We only show slots that are actually bookable after business hours, buffers, and existing appointments are checked.",
+      "step4": "Enter your name and WhatsApp number to receive the booking confirmation right away."
+    },
+    "info": {
+      "address": "Address",
+      "whatsapp": "WhatsApp",
+      "pending": "Available after confirmation"
+    },
+    "labels": {
+      "minutes": "{{count}} min",
+      "noEnglishName": "No English name"
+    },
+    "noPreference": {
+      "title": "No preference",
+      "description": "Show me the earliest available times across the whole team."
+    },
+    "form": {
+      "name": "Your name",
+      "phone": "WhatsApp number"
+    },
+    "summary": {
+      "service": "Service",
+      "staff": "Staff",
+      "date": "Date",
+      "time": "Time"
+    },
+    "actions": {
+      "edit": "Edit",
+      "confirm": "Confirm booking",
+      "submitting": "Confirming..."
+    },
+    "emptySlots": "No times are available for this date. Try another day or another team member.",
+    "success": {
+      "eyebrow": "Booking confirmed",
+      "title": "Your appointment is booked",
+      "description": "Your booking summary is ready and a WhatsApp confirmation is on its way.",
+      "addToCalendar": "Add to calendar",
+      "confirmationPending": "The booking is confirmed, but the WhatsApp confirmation could not be sent yet."
+    },
+    "closed": {
+      "eyebrow": "Booking paused",
+      "title": "Online booking is currently closed",
+      "description": "The business has paused online booking for now. Use the contact details below to reach the team directly.",
+      "messageLabel": "Current customer message",
+      "defaultMessage": "Online booking is paused right now. Please call us or contact us on WhatsApp.",
+      "contactAction": "Open WhatsApp",
+      "mapsAction": "Open Google Maps"
+    },
+    "errors": {
+      "loadFailed": "We could not load this booking page right now.",
+      "slotsFailed": "We could not load the available slots right now.",
+      "submitFailed": "We could not confirm the booking right now."
+    }
+  },
+  "home": {
+    "eyebrow": "WhatsApp-Native Booking for Lebanon",
+    "title": "Appointments that feel clear from the first click",
+    "titleEnglish": "Booking Confirmation",
+    "description": "Mawid helps Lebanese salons, clinics, and barbershops present a clean booking experience in English first, with Arabic always close by for bilingual customers.",
+    "descriptionEnglish": "Arabic-first appointment booking built for Lebanon with a WhatsApp-native flow.",
+    "cta": "Get Started",
+    "cards": {
+      "authTitle": "Email Sign-In",
+      "authEnglish": "Email Login",
+      "authBody": "Owners can enter quickly with email verification while keeping WhatsApp for customer communication.",
+      "authBodyEnglish": "Fast owner authentication with email-based verification.",
+      "servicesTitle": "Service and Staff Flow",
+      "servicesEnglish": "Service And Staff Selection",
+      "servicesBody": "Customers can move from service to specialist to time slot in a simple, guided path.",
+      "servicesBodyEnglish": "A clear flow for selecting services, staff, and the right time slot.",
+      "foundationTitle": "Built for Real Operations",
+      "foundationEnglish": "Production Foundation",
+      "foundationBody": "The homepage now reflects a bilingual experience with clearer hierarchy, responsive layout, and language-aware reading order.",
+      "foundationBodyEnglish": "PWA, RTL, and shared API foundations are ready for the next sprint."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "homeEnglish": "Home",
+    "login": "Login",
+    "loginEnglish": "Login"
+  },
+  "status": {
+    "readyTitle": "Ready for bilingual booking",
+    "readyEnglish": "Ready To Book",
+    "readyBody": "When English is selected, the English line now leads and Arabic stays visible underneath as the secondary supporting line.",
+    "readyBodyEnglish": "The bilingual booking foundation is ready with Arabic kept as the dominant language."
+  },
+  "wizard": {
+    "loading": "Loading business setup...",
+    "eyebrow": "Business Setup",
+    "title": "Let’s prepare your business in four steps",
+    "subtitle": "Add the core business details, working hours, and contact information so the owner account is ready to operate from day one.",
+    "steps": {
+      "step1Title": "Step 1: Business Identity",
+      "step1Description": "Business name, type, and governorate.",
+      "step2Title": "Step 2: Working Hours",
+      "step2Description": "Choose open days and set hours for each day.",
+      "step3Title": "Step 3: Reachability",
+      "step3Description": "Phone, landline, social pages, maps link, and address.",
+      "step4Title": "Step 4: Review And Finish",
+      "step4Description": "Check everything once before entering the dashboard."
+    },
+    "fields": {
+      "logo": "Business Logo",
+      "logoPlaceholder": "Logo",
+      "logoHint": "Choose a clear image so the logo appears in the dashboard header.",
+      "nameAr": "Business Name (Arabic)",
+      "nameEn": "Business Name (English)",
+      "type": "Business Type",
+      "governorate": "Governorate",
+      "openTime": "Open At",
+      "closeTime": "Close At",
+      "phone": "Phone Number",
+      "landline": "Landline",
+      "landlineHint": "Optional",
+      "instagramPageName": "Instagram Page Name",
+      "facebookName": "Facebook Page Name",
+      "tiktokPage": "TikTok Page Name",
+      "socialOptionalHint": "Optional",
+      "googleMapsUrl": "Google Maps URL",
+      "address": "Address"
+    },
+    "types": {
+      "salon": "Salon",
+      "barbershop": "Barbershop",
+      "clinic": "Clinic",
+      "dental": "Dental Clinic",
+      "physiotherapy": "Physiotherapist",
+      "nutritionClinic": "Nutrition Clinic",
+      "tattooStudio": "Tattoo Studio",
+      "tutoringCenter": "Tutor Or Coaching Center",
+      "nailStudio": "Nail Studio",
+      "spa": "Spa",
+      "other": "Other"
+    },
+    "governorates": {
+      "beirut": "Beirut",
+      "mountLebanon": "Mount Lebanon",
+      "north": "North",
+      "akkar": "Akkar",
+      "bekaa": "Bekaa",
+      "baalbekHermel": "Baalbek-Hermel",
+      "south": "South",
+      "nabatieh": "Nabatieh"
+    },
+    "days": {
+      "sunday": "Sunday",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday"
+    },
+    "hours": {
+      "openToggle": "Open this day",
+      "openDay": "Open day",
+      "closedDay": "Closed"
+    },
+    "review": {
+      "title": "Review Setup",
+      "subtitle": "Once you finish, we will take you straight into the dashboard with the saved business profile.",
+      "phone": "Phone Number",
+      "landline": "Landline",
+      "businessName": "Business Name",
+      "businessType": "Business Type",
+      "governorate": "Governorate",
+      "instagramPageName": "Instagram Page Name",
+      "facebookName": "Facebook Page Name",
+      "tiktokPage": "TikTok Page Name",
+      "maps": "Maps URL",
+      "address": "Address",
+      "notProvided": "Not provided"
+    },
+    "actions": {
+      "back": "Back",
+      "next": "Next",
+      "finish": "Finish Setup",
+      "saving": "Saving..."
+    },
+    "errors": {
+      "loadFailed": "We could not load the business setup data right now.",
+      "nameRequired": "Please enter the Arabic business name.",
+      "governorateRequired": "Please select the governorate.",
+      "phoneRequired": "Please enter the phone number.",
+      "invalidWorkingHours": "Make sure each open day closes after it opens.",
+      "saveFailed": "We could not save the business setup. Please try again."
+    }
+  },
+  "dashboard": {
+    "nav": {
+      "home": "Home",
+      "calendar": "Calendar",
+      "services": "Services",
+      "staff": "Staff",
+      "clients": "Clients",
+      "settings": "Settings"
+    },
+    "shell": {
+      "ownerSpace": "Owner Space",
+      "readyToRun": "Ready to run",
+      "soon": "Soon",
+      "logout": "Log out",
+      "overview": "Overview",
+      "ownerAccount": "Owner account"
+    },
+    "home": {
+      "eyebrow": "Dashboard",
+      "title": "Welcome to {{name}}",
+      "description": "Track today’s performance, spot busy windows, and keep a sharp view on no-shows and your best-performing services.",
+      "empty": "No data yet for this period.",
+      "today": {
+        "appointments": "Today’s appointments",
+        "revenue": "Today’s revenue",
+        "weekRevenue": "This week’s revenue",
+        "noShowRate": "This month’s no-show rate",
+        "noShowMeta": "{{missed}} missed out of {{total}} finished appointments"
+      },
+      "weekRevenue": {
+        "title": "This week revenue",
+        "description": "Completed bookings only, shown from Monday to Sunday."
+      },
+      "topServices": {
+        "title": "Top 5 services this month",
+        "description": "Ranked by completed bookings.",
+        "bookings": "{{count}} bookings"
+      },
+      "noShow": {
+        "title": "No-show pulse",
+        "description": "Month-to-date rate based on finished appointments.",
+        "rate": "No-show rate",
+        "counter": "{{missed}} / {{total}} appointments"
+      },
+      "heatmap": {
+        "title": "Busiest hours heatmap",
+        "description": "This month’s booking density by day and hour."
+      },
+      "errors": {
+        "loadFailed": "We could not load the analytics dashboard right now."
+      }
+    },
+    "clients": {
+      "eyebrow": "Client CRM",
+      "title": "Know who keeps coming back",
+      "description": "Search by name or phone, review visit history, and keep private notes for each client profile.",
+      "searchPlaceholder": "Search by client name or phone",
+      "totalLabel": "Clients",
+      "emptyTitle": "No clients yet",
+      "emptyDescription": "Clients will appear here automatically as bookings are created.",
+      "lastVisit": "Last visit: {{date}}",
+      "never": "No visits yet",
+      "cards": {
+        "visits": "Visits",
+        "completed": "Completed",
+        "noShows": "No-shows"
+      },
+      "status": {
+        "confirmed": "Confirmed",
+        "completed": "Completed",
+        "no_show": "No-show",
+        "cancelled": "Cancelled",
+        "none": "No bookings"
+      },
+      "actions": {
+        "previous": "Previous",
+        "next": "Next"
+      },
+      "pagination": "Page {{page}} of {{totalPages}}",
+      "errors": {
+        "loadFailed": "We could not load the clients list right now."
+      }
+    },
+    "clientProfile": {
+      "back": "Back to clients",
+      "eyebrow": "Client profile",
+      "lastVisit": "Last visit: {{date}}",
+      "cards": {
+        "totalVisits": "Total visits",
+        "completedVisits": "Completed",
+        "confirmedVisits": "Upcoming confirmed",
+        "noShows": "No-shows"
+      },
+      "notes": {
+        "title": "Private notes",
+        "description": "Only your team can see these notes.",
+        "placeholder": "Add preferences, reminders, allergies, favorite staff member, or anything useful before the next visit.",
+        "blurHint": "Autosaves on blur",
+        "saving": "Saving..."
+      },
+      "visits": {
+        "title": "Visit history",
+        "description": "Services, staff, statuses, and notes across every appointment.",
+        "price": "Service price"
+      },
+      "feedback": {
+        "notesSaved": "Client notes saved."
+      },
+      "errors": {
+        "loadFailed": "We could not load this client profile right now.",
+        "notesSaveFailed": "We could not save the client notes right now."
+      }
+    },
+    "settings": {
+      "eyebrow": "Business settings",
+      "title": "Control how the booking page behaves",
+      "description": "Update the public identity, working hours, booking rules, and the customer-facing closed message from one production-ready settings surface.",
+      "loading": "Loading settings...",
+      "publicBookingLink": "Public booking link",
+      "notAvailable": "Not available yet",
+      "notProvided": "Not provided",
+      "bookingStatus": {
+        "title": "Booking status",
+        "open": "Open for online bookings",
+        "closed": "Closed, show contact message"
+      },
+      "identity": {
+        "title": "Public identity",
+        "description": "Keep the booking page polished with the latest name, logo, address, maps link, and Instagram handle.",
+        "badge": "Live profile",
+        "logoHint": "Upload a clear mark so the dashboard header and public booking page feel trustworthy at a glance."
+      },
+      "bookingControls": {
+        "title": "Booking controls",
+        "description": "Choose whether customers can book right now and tune the booking window and buffer rules that protect the calendar.",
+        "openToggle": "Accept online bookings",
+        "openHint": "When booking is closed, the public page will stop the booking flow and show your custom Arabic guidance instead.",
+        "closedMessage": "Closed booking message (Arabic)",
+        "closedMessagePlaceholder": "Online booking is paused right now. Please call us or contact us on WhatsApp.",
+        "closedMessageHint": "This message appears on the public booking page whenever online booking is switched off.",
+        "advanceDays": "Booking advance limit (days)",
+        "advanceDaysHint": "Customers cannot book beyond this number of days ahead.",
+        "bufferMinutes": "Buffer between appointments",
+        "bufferMinutesHint": "Add a cleanup or prep gap after every appointment.",
+        "bufferOption": "{{count}} minutes"
+      },
+      "workingHours": {
+        "title": "Working hours",
+        "description": "Changes apply immediately to future availability while keeping already confirmed bookings untouched."
+      },
+      "snapshot": {
+        "title": "Current snapshot",
+        "tier": "Subscription tier",
+        "billingDate": "Next billing date",
+        "whatsappUsage": "WhatsApp usage this month"
+      },
+      "billing": {
+        "tiers": {
+          "solo": "Solo",
+          "salon": "Salon",
+          "clinic": "Clinic",
+          "chain": "Chain"
+        },
+        "notScheduled": "Not scheduled yet"
+      },
+      "hint": {
+        "title": "A good operational habit",
+        "description": "Review this page every time your opening hours, booking backlog, or front-desk contact details change so customers always see the same reality your team works with."
+      },
+      "preview": {
+        "title": "Public-page snapshot",
+        "address": "Address",
+        "instagram": "Instagram",
+        "bookingRules": "Booking rules",
+        "rulesSummary": "Customers can book up to {{advanceDays}} days ahead with a {{bufferMinutes}}-minute buffer between appointments."
+      },
+      "actions": {
+        "save": "Save changes",
+        "saving": "Saving..."
+      },
+      "feedback": {
+        "saved": "Business settings were updated successfully."
+      },
+      "errors": {
+        "nameRequired": "Please enter the Arabic business name.",
+        "loadFailed": "We could not load the business settings right now.",
+        "invalidWorkingHours": "Make sure every open day closes after it opens.",
+        "saveFailed": "We could not save the business details right now."
+      }
+    },
+    "calendar": {
+      "loading": "Loading calendar...",
+      "eyebrow": "Owner Calendar",
+      "title": "Manage appointments hour by hour",
+      "description": "See bookings and blocked time in a live day or week grid, drag appointments to move them, and handle walk-ins without leaving the dashboard.",
+      "longPressHint": "Long-press or right-click any time slot to block time quickly.",
+      "stats": {
+        "bookings": "Visible bookings",
+        "confirmed": "Confirmed bookings",
+        "blocks": "Blocked slots"
+      },
+      "views": {
+        "day": "Day view",
+        "week": "Week view"
+      },
+      "filters": {
+        "allStaff": "All staff"
+      },
+      "labels": {
+        "blockedTime": "Blocked time",
+        "allStaff": "All staff"
+      },
+      "status": {
+        "confirmed": "Confirmed",
+        "completed": "Completed",
+        "no_show": "No-show",
+        "cancelled": "Cancelled"
+      },
+      "actions": {
+        "walkIn": "Add walk-in",
+        "previous": "Previous",
+        "next": "Next",
+        "close": "Close",
+        "complete": "Complete",
+        "noShow": "No-show",
+        "cancelBooking": "Cancel booking",
+        "reschedule": "Reschedule",
+        "saveReschedule": "Save new time",
+        "deleteBlock": "Delete blocked time",
+        "saveWalkIn": "Create walk-in",
+        "saveBlock": "Save blocked time"
+      },
+      "sheet": {
+        "bookingEyebrow": "Appointment details",
+        "blockEyebrow": "Blocked time",
+        "time": "Time",
+        "staff": "Staff",
+        "phone": "Phone",
+        "price": "Price"
+      },
+      "form": {
+        "walkInEyebrow": "Quick booking",
+        "walkInTitle": "Add a walk-in appointment",
+        "blockEyebrow": "Time off",
+        "blockTitle": "Block time on the calendar",
+        "clientName": "Client name",
+        "clientPhone": "WhatsApp phone",
+        "date": "Date",
+        "time": "Time",
+        "startTime": "Start time",
+        "endTime": "End time",
+        "selectService": "Select a service",
+        "selectStaff": "Select a staff member",
+        "notes": "Notes",
+        "note": "Reason or note"
+      },
+      "feedback": {
+        "rescheduled": "The appointment was rescheduled and the customer was notified on WhatsApp.",
+        "rescheduledWithoutWhatsapp": "The appointment was rescheduled, but the WhatsApp notification could not be sent.",
+        "walkInCreated": "The walk-in booking was created successfully.",
+        "walkInCreatedWithoutWhatsapp": "The walk-in booking was created, but the WhatsApp confirmation could not be sent.",
+        "blockCreated": "Blocked time was added to the calendar.",
+        "blockDeleted": "Blocked time was removed.",
+        "status": {
+          "completed": "The appointment was marked as completed.",
+          "no_show": "The appointment was marked as no-show.",
+          "cancelled": "The appointment was cancelled."
+        }
+      },
+      "errors": {
+        "loadFailed": "We could not load the calendar right now.",
+        "statusFailed": "We could not update the booking status right now.",
+        "rescheduleFailed": "We could not reschedule this booking right now.",
+        "walkInFailed": "We could not create the walk-in booking right now.",
+        "blockFailed": "We could not block this time right now.",
+        "blockDeleteFailed": "We could not delete this blocked time right now."
+      }
+    },
+    "services": {
+      "loading": "Loading services...",
+      "eyebrow": "Services",
+      "title": "Manage your service menu",
+      "description": "Build the booking catalog, set pricing in USD, review the LBP equivalent, and choose which team members can deliver each service.",
+      "listTitle": "Services list",
+      "listDescription": "Drag to reorder the booking flow and keep inactive services for later without losing your setup.",
+      "dragHint": "Drag cards or use the move buttons to reorder.",
+      "emptyTitle": "No services yet",
+      "emptyDescription": "Create the first service so the booking menu starts taking shape.",
+      "stats": {
+        "total": "Total services",
+        "active": "Active services",
+        "staff": "Active staff"
+      },
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "cards": {
+        "duration": "Duration",
+        "durationValue": "{{count}} minutes",
+        "price": "Price",
+        "staff": "Assigned staff"
+      },
+      "form": {
+        "create": "Create service",
+        "editing": "Editing service",
+        "newTitle": "New service",
+        "nameAr": "Service name (Arabic)",
+        "nameEn": "Service name (English)",
+        "duration": "Duration in minutes",
+        "priceUsd": "Price in USD",
+        "depositUsd": "Deposit in USD",
+        "depositOptional": "Leave blank if no deposit is required.",
+        "active": "Visible for booking",
+        "activeHint": "Inactive services stay saved but disappear from the public booking flow.",
+        "staffAssignments": "Staff assignment",
+        "staffAssignmentsHint": "Choose who can perform this service.",
+        "noEnglishName": "No English name"
+      },
+      "actions": {
+        "new": "New service",
+        "clear": "Clear",
+        "close": "Close",
+        "edit": "Edit service",
+        "save": "Save service",
+        "saving": "Saving...",
+        "archive": "Archive service",
+        "delete": "Delete service",
+        "view": "View service",
+        "moveUp": "Move up",
+        "moveDown": "Move down",
+        "activate": "Activate",
+        "deactivate": "Deactivate"
+      },
+      "view": {
+        "eyebrow": "Service details",
+        "nameAr": "Service name (Arabic)",
+        "nameEn": "Service name (English)",
+        "duration": "Duration in minutes",
+        "bookingVisibility": "Visible for booking",
+        "visible": "Visible for booking",
+        "hidden": "Hidden from booking",
+        "priceUsd": "Price in USD",
+        "depositUsd": "Deposit in USD",
+        "noDeposit": "No deposit",
+        "staffAssignments": "Staff assignment",
+        "noStaffAssigned": "No staff assigned yet"
+      },
+      "feedback": {
+        "created": "The service was created successfully.",
+        "updated": "The service was updated successfully.",
+        "activated": "The service is active again.",
+        "deactivated": "The service was hidden from bookings.",
+        "deleted": "The service was removed from the list.",
+        "archived": "The service was archived.",
+        "orderSaved": "The service order was updated."
+      },
+      "errors": {
+        "loadFailed": "We could not load the services right now.",
+        "saveFailed": "We could not save the service right now.",
+        "archiveFailed": "We could not archive the service right now.",
+        "reorderFailed": "We could not update the service order right now."
+      }
+    },
+    "staff": {
+      "loading": "Loading staff...",
+      "eyebrow": "Staff",
+      "title": "Manage your team and schedules",
+      "description": "Add team members, connect each person to the right services, and decide whether they follow the business hours or their own schedule.",
+      "listTitle": "Staff list",
+      "listDescription": "{{name}} can now organize who appears in booking and how each schedule behaves during availability checks.",
+      "emptyTitle": "No staff yet",
+      "emptyDescription": "Create the first team member to start assigning services and working hours.",
+      "businessHoursTitle": "Current business hours",
+      "hoursSummary": "{{open}} to {{close}}",
+      "closed": "Closed",
+      "usesBusinessHours": "Uses business hours",
+      "customSchedule": "Custom schedule",
+      "noPhone": "No phone number",
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "stats": {
+        "total": "Total staff",
+        "active": "Active staff",
+        "customSchedule": "Custom schedules"
+      },
+      "cards": {
+        "phone": "Phone",
+        "services": "Assigned services",
+        "status": "Status"
+      },
+      "form": {
+        "create": "Create staff member",
+        "editing": "Editing staff member",
+        "newTitle": "New staff member",
+        "nameAr": "Name (Arabic)",
+        "nameEn": "Name (English)",
+        "phone": "Phone number",
+        "photoUrl": "Photo URL",
+        "active": "Available for bookings",
+        "activeHint": "Inactive staff stay saved but can be hidden from selection.",
+        "useBusinessHours": "Use business hours",
+        "useBusinessHoursHint": "Turn this off to set a custom weekly schedule.",
+        "serviceAssignments": "Service assignment",
+        "serviceAssignmentsHint": "Choose the services this staff member can perform.",
+        "scheduleTitle": "Weekly schedule",
+        "scheduleUsesBusinessHours": "This team member currently follows the business schedule.",
+        "scheduleCustom": "You can adjust each day below.",
+        "openDay": "Open this day",
+        "noEnglishName": "No English name"
+      },
+      "actions": {
+        "new": "New staff member",
+        "clear": "Clear",
+        "close": "Close",
+        "edit": "Edit staff member",
+        "save": "Save staff member",
+        "saving": "Saving...",
+        "archive": "Archive staff member",
+        "delete": "Delete staff member",
+        "view": "View staff",
+        "activate": "Activate",
+        "deactivate": "Deactivate"
+      },
+      "view": {
+        "eyebrow": "Staff details",
+        "nameAr": "Name (Arabic)",
+        "nameEn": "Name (English)",
+        "phone": "Phone number",
+        "bookingVisibility": "Visible for booking",
+        "visible": "Visible for booking",
+        "hidden": "Hidden from booking",
+        "scheduleMode": "Schedule mode",
+        "photoUrl": "Photo URL",
+        "noPhoto": "No photo URL",
+        "serviceAssignments": "Service assignment",
+        "noServicesAssigned": "No services assigned yet",
+        "workingHours": "Working hours"
+      },
+      "feedback": {
+        "created": "The staff member was created successfully.",
+        "updated": "The staff member was updated successfully.",
+        "activated": "The staff member is active again.",
+        "deactivated": "The staff member was hidden from booking.",
+        "deleted": "The staff member was removed from the list.",
+        "archived": "The staff member was archived."
+      },
+      "errors": {
+        "loadFailed": "We could not load the staff page right now.",
+        "saveFailed": "We could not save the staff member right now.",
+        "archiveFailed": "We could not archive the staff member right now."
+      }
+    }
+  },
+  "landing": {
+    "header": {
+      "howItWorks": "How it works",
+      "features": "Features",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "seeDemo": "See demo",
+      "startFree": "Start free",
+      "menu": "Menu"
+    },
+    "hero": {
+      "eyebrowAr": "مصنوع للبنان",
+      "eyebrowEn": "Built for Lebanon",
+      "titleAr": "خلّص من الحجوزات على الواتساب.",
+      "titleEn": "Stop managing bookings on WhatsApp. Let Mawid handle it.",
+      "bodyAr": "موعد يرسل تأكيدات الحجز والتذكيرات تلقائياً على الواتساب، يدير جداول فريقك، ويمنع الحجوزات المزدوجة — بدون ما تحرك إصبعك.",
+      "bodyEn": "Mawid sends booking confirmations and reminders automatically via WhatsApp, manages your team schedule, and prevents double-bookings — without you lifting a finger.",
+      "primaryCta": "ابدأ مجاناً",
+      "primaryNote": "Start free · No credit card",
+      "secondaryCta": "شوف الديمو",
+      "trustPills": ["عربي + English", "واتساب مباشر", "بدون تطبيق", "موبايل فريندلي", "مجاني للبداية"],
+      "mockup": {
+        "confirmationTitleAr": "تأكيد الحجز",
+        "confirmationTitleEn": "Booking confirmation",
+        "salonName": "Salon Rita Beirut",
+        "serviceLine": "Hair Color · Rita Khalil",
+        "dateLabel": "التاريخ",
+        "timeLabel": "الوقت",
+        "staffLabel": "الموظفة",
+        "staffName": "ريتا خليل",
+        "notificationTitle": "New booking",
+        "notificationBody": "Rita Khalil — Hair color — Tomorrow 3pm"
+      }
+    },
+    "socialProof": {
+      "items": [
+        "Arabic-first platform",
+        "WhatsApp Business API certified",
+        "No double-bookings guaranteed",
+        "Works on any phone, no app needed",
+        "Lebanese-built and supported"
+      ]
+    },
+    "howItWorks": {
+      "titleAr": "كيف يشتغل موعد؟",
+      "titleEn": "How does Mawid work?",
+      "steps": [
+        {
+          "heading": "سجّل نشاطك التجاري",
+          "bodyAr": "أضف اسم الصالون، ساعات العمل، والخدمات اللي بتقدمها — بالعربي أو الإنجليزي",
+          "bodyEn": "Add your salon name, working hours, and services — in Arabic or English"
+        },
+        {
+          "heading": "أضف فريقك والمواعيد المتاحة",
+          "bodyAr": "كل موظف عنده جدوله الخاص، والزبائن بيشوفوا بس الأوقات الفاضية",
+          "bodyEn": "Each staff member has their own schedule. Customers only see available slots."
+        },
+        {
+          "heading": "شارك رابط الحجز وموعد يكمّل الباقي",
+          "bodyAr": "تأكيدات وتذكيرات واتساب تلقائية — بدون ما ترد على أي رسالة",
+          "bodyEn": "Automatic WhatsApp confirmations and reminders — without replying to a single message"
+        }
+      ]
+    },
+    "whySwitch": {
+      "titleAr": "ليش الصالونات تتركها الواتساب وتجي على موعد؟",
+      "titleEn": "Why businesses switch to Mawid",
+      "cards": [
+        {
+          "problemAr": "راحت عليك حجوزات بسبب رسايل ما شفتها",
+          "problemEn": "Lost bookings from missed WhatsApp messages",
+          "solutionAr": "موعد بيرد تلقائي ويحجز بدالك",
+          "solutionEn": "Mawid confirms automatically, no replies needed"
+        },
+        {
+          "problemAr": "زبائن ما جوا وكرسي فاضي يخسّرك فلوس",
+          "problemEn": "No-shows drain your revenue daily",
+          "solutionAr": "تذكيرات واتساب قبل 24 ساعة و2 ساعة",
+          "solutionEn": "Automatic reminders 24h and 2h before every appointment"
+        },
+        {
+          "problemAr": "ما بتعرف مين شاغل وقته ومين فاضي",
+          "problemEn": "No visibility into team availability",
+          "solutionAr": "جدول موحد لكل الفريق، واضح ومرتب",
+          "solutionEn": "One unified calendar for your whole team"
+        },
+        {
+          "problemAr": "بتضيع ساعات كل يوم على رسايل الحجز",
+          "problemEn": "Hours wasted daily on booking messages",
+          "solutionAr": "رابط واحد، الزبون يحجز لحاله",
+          "solutionEn": "One link — customers book themselves, anytime"
+        }
+      ]
+    },
+    "features": {
+      "titleAr": "كل اللي محتاجه بمكان واحد",
+      "titleEn": "Everything you need, in one place",
+      "items": [
+        {
+          "titleAr": "صفحة حجز خاصة فيك",
+          "titleEn": "Your own booking page",
+          "descAr": "mawid.app/اسم-صالونك — الزبون يحجز بدون تطبيق أو حساب",
+          "descEn": "mawid.app/your-salon — customers book without any app or account"
+        },
+        {
+          "titleAr": "تأكيدات وتذكيرات واتساب",
+          "titleEn": "WhatsApp confirmations & reminders",
+          "descAr": "كل حجز بيجي معه تأكيد فوري وتذكيرين تلقائيين",
+          "descEn": "Every booking gets an instant confirmation and two automatic reminders"
+        },
+        {
+          "titleAr": "إدارة الفريق والمواعيد",
+          "titleEn": "Team & schedule management",
+          "descAr": "كل موظف عنده رابطه وجدوله الخاص",
+          "descEn": "Each staff member has their own link and schedule"
+        },
+        {
+          "titleAr": "تقويم وحجوزات walk-in",
+          "titleEn": "Calendar & walk-in bookings",
+          "descAr": "أضف زبائن جاوا من دون موعد بضغطة واحدة",
+          "descEn": "Add walk-in customers with one tap"
+        },
+        {
+          "titleAr": "عربي وإنجليزي",
+          "titleEn": "Arabic & English",
+          "descAr": "الواجهة بالعربي، والزبون يختار لغته",
+          "descEn": "Arabic-first interface, customers choose their language"
+        },
+        {
+          "titleAr": "داشبورد موبايل",
+          "titleEn": "Mobile dashboard",
+          "descAr": "شيل شغلك من تليفونك — بدون لابتوب",
+          "descEn": "Run your business from your phone — no laptop needed"
+        }
+      ]
+    },
+    "trust": {
+      "titleAr": "موعد ما بيخذل",
+      "titleEn": "Mawid doesn't let you down",
+      "points": [
+        {
+          "titleAr": "ما في حجز مزدوج",
+          "titleEn": "Zero double-bookings",
+          "desc": "الخوارزمية بتمنع أي تعارض في المواعيد تلقائياً"
+        },
+        {
+          "titleAr": "تذكيرات مضمونة",
+          "titleEn": "Guaranteed reminders",
+          "desc": "كل تذكير واتساب منتتبّع — بنعرف إذا وصل"
+        },
+        {
+          "titleAr": "بياناتك خاصة",
+          "titleEn": "Your data is private",
+          "desc": "معلومات زبائنك ما بتشاركها مع حدا أبداً"
+        },
+        {
+          "titleAr": "متاح 24/7",
+          "titleEn": "Always available",
+          "desc": "الزبائن يحجزوا بأي وقت — حتى لما إنت نايم"
+        }
+      ]
+    },
+    "screenshots": {
+      "titleAr": "شوف موعد من جوا",
+      "titleEn": "See Mawid from the inside",
+      "mockups": {
+        "bookingPage": {
+          "button": "اختر وقتك",
+          "captionAr": "صفحة الحجز العامة",
+          "captionEn": "Public booking page"
+        },
+        "dashboard": {
+          "captionAr": "تقويم لوحة التحكم",
+          "captionEn": "Owner dashboard calendar"
+        },
+        "whatsapp": {
+          "message": "أهلاً ريتا، تم تأكيد حجزك لخدمة Hair Color يوم الثلاثاء 24 آذار الساعة 3:00 مع ريتا خليل.",
+          "captionAr": "رسالة تأكيد واتساب",
+          "captionEn": "WhatsApp confirmation"
+        }
+      }
+    },
+    "testimonials": {
+      "titleAr": "شو قالوا عنا",
+      "titleEn": "What they say",
+      "items": [
+        {
+          "quoteAr": "ما عدت أرد على رسايل الحجز. الزبائن يحجزوا لحالهم والتذكيرات بتروح تلقائي.",
+          "quoteEn": "I no longer reply to booking messages. Customers book themselves and reminders go automatically.",
+          "name": "مايا ر.",
+          "business": "صاحبة صالون — بيروت"
+        },
+        {
+          "quoteAr": "الحجوزات المتأخرة والغيابات انخفضت بشكل واضح بعد ما بدأنا نستخدم موعد.",
+          "quoteEn": "Late bookings and no-shows dropped noticeably after we started using Mawid.",
+          "name": "كريم م.",
+          "business": "صالون حلاقة — المتن"
+        },
+        {
+          "quoteAr": "بسيط، عربي، وشغّال على تليفوني. هيك كنت محتاج.",
+          "quoteEn": "Simple, Arabic, and works on my phone. That's exactly what I needed.",
+          "name": "لارا ك.",
+          "business": "مركز تجميل — أشرفية"
+        }
+      ],
+      "disclaimer": "Testimonials represent early user feedback during beta testing."
+    },
+    "pricing": {
+      "titleAr": "أسعار واضحة، بدون مفاجآت",
+      "titleEn": "Clear pricing, no surprises",
+      "subtitleAr": "ابدأ مجاناً، ادفع بس لما تكون جاهز",
+      "subtitleEn": "Start free, pay only when you're ready",
+      "cta": "ابدأ مجاناً",
+      "tiers": [
+        {
+          "badge": "للفرد",
+          "badgeAlt": "Solo",
+          "lbp": "≈ 2,600,000 ل.ل.",
+          "features": ["عضو واحد في الفريق", "حجوزات غير محدودة", "صفحة حجز خاصة", "تأكيدات واتساب", "بروفايلات الزبائن"]
+        },
+        {
+          "badge": "الأكثر طلباً",
+          "lbp": "≈ 5,300,000 ل.ل.",
+          "features": ["8 أعضاء في الفريق", "حجوزات غير محدودة", "دومين خاص", "بطاقات ولاء وقسائم", "حملات واتساب", "تقارير أسبوعية"]
+        },
+        {
+          "badge": "للعيادات والسبا",
+          "badgeAlt": "Clinics & Spas",
+          "lbp": "≈ 10,600,000 ل.ل.",
+          "features": ["فريق غير محدود", "3 فروع", "نماذج استقبال طبية", "تقارير متقدمة", "onboarding احترافي"]
+        }
+      ],
+      "noteAr": "كل الباقات تبدأ بـ 14 يوم مجاناً. ما في كريدت كارد مطلوب.",
+      "noteEn": "All plans start with a 14-day free trial. No credit card required."
+    },
+    "faq": {
+      "titleAr": "أسئلة شايعة",
+      "titleEn": "Frequently asked questions",
+      "items": [
+        {
+          "questionAr": "كيف ابدأ؟",
+          "questionEn": "How fast can I get started?",
+          "answerAr": "بتسجل، بتضيف خدماتك وأوقات عملك، وبتشارك رابط الحجز — كل هيدا بأقل من 30 دقيقة.",
+          "answerEn": "Sign up, add your services and hours, share your booking link — all in under 30 minutes."
+        },
+        {
+          "questionAr": "الزبائن لازم يحملوا تطبيق؟",
+          "questionEn": "Do customers need an app?",
+          "answerAr": "لا. الزبون بيفتح الرابط من أي متصفح على تليفونه ويحجز مباشرة.",
+          "answerEn": "No. Customers open the link in any phone browser and book directly. No download ever."
+        },
+        {
+          "questionAr": "كيف بتشتغل التذكيرات؟",
+          "questionEn": "How do WhatsApp reminders work?",
+          "answerAr": "موعد بيبعت تذكير واتساب قبل 24 ساعة وقبل ساعتين من كل موعد تلقائياً.",
+          "answerEn": "Mawid sends a WhatsApp reminder 24 hours and 2 hours before every appointment automatically."
+        },
+        {
+          "questionAr": "فيني أدير أكثر من موظف؟",
+          "questionEn": "Can I manage multiple staff?",
+          "answerAr": "أيه. كل موظف عنده جدوله الخاص ورابط حجز خاص فيه.",
+          "answerEn": "Yes. Each staff member has their own schedule and their own booking link."
+        },
+        {
+          "questionAr": "موعد بدعم العربي والإنجليزي؟",
+          "questionEn": "Does Mawid support Arabic and English?",
+          "answerAr": "أيه، موعد عربي أولاً — بس الزبائن يقدروا يختاروا الإنجليزي إذا بدهم.",
+          "answerEn": "Yes, Mawid is Arabic-first — but customers can switch to English anytime."
+        },
+        {
+          "questionAr": "فيني أوقف الاشتراك؟",
+          "questionEn": "Can I cancel anytime?",
+          "answerAr": "أيه، بتقدر توقف بأي وقت بدون أي التزام أو رسوم إلغاء.",
+          "answerEn": "Yes, cancel anytime with no commitment or cancellation fees."
+        }
+      ]
+    },
+    "finalCta": {
+      "titleAr": "جاهز تاخد صالونك للمستوى الجاي؟",
+      "titleEn": "Ready to take your salon to the next level?",
+      "bodyAr": "ابدأ مجاناً اليوم. لا كريدت كارد، لا التزامات.",
+      "bodyEn": "Start free today. No credit card, no commitments.",
+      "primaryCta": "ابدأ مجاناً",
+      "secondaryCta": "شوف الديمو",
+      "note": "14 يوم مجاناً · بدون كريدت كارد · بتلغي بأي وقت"
+    },
+    "footer": {
+      "taglineAr": "حجوزاتك، بالطريقة الصح",
+      "taglineEn": "Your bookings, done right",
+      "groups": {
+        "product": {
+          "heading": "المنتج",
+          "headingEn": "Product",
+          "links": ["المميزات", "الأسعار", "كيف يشتغل", "أسئلة شايعة"],
+          "linksEn": ["Features", "Pricing", "How it works", "FAQ"]
+        },
+        "company": {
+          "heading": "الشركة",
+          "headingEn": "Company",
+          "links": ["عن موعد", "المدونة", "تواصل معنا", "وظائف"],
+          "linksEn": ["About", "Blog", "Contact", "Careers"]
+        },
+        "legal": {
+          "heading": "قانوني",
+          "headingEn": "Legal",
+          "links": ["سياسة الخصوصية", "شروط الاستخدام", "سياسة الكوكيز"],
+          "linksEn": ["Privacy Policy", "Terms of Service", "Cookie Policy"]
+        }
+      },
+      "copyright": "© 2025 Mawid. All rights reserved."
+    }
+  }
+}

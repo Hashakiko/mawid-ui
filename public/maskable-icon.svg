@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="176" fill="#022c22"/>
+  <circle cx="256" cy="256" r="176" fill="url(#maskGradient)"/>
+  <path d="M150 342V170h58l48 67 48-67h58v172h-58V257l-48 61-48-61v85h-58Z" fill="#f8fafc"/>
+  <circle cx="360" cy="162" r="34" fill="#f59e0b"/>
+  <defs>
+    <linearGradient id="maskGradient" x1="112" y1="120" x2="404" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#115e59"/>
+    </linearGradient>
+  </defs>
+</svg>

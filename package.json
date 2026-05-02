@@ -1,0 +1,41 @@
+{
+  "name": "mawid-ui",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b && vite build",
+    "dev": "vite",
+    "test": "echo \"No tests for portfolio UI copy\""
+  },
+  "dependencies": {
+    "@tailwindcss/typography": "0.5.16",
+    "axios": "1.7.9",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "date-fns": "4.1.0",
+    "framer-motion": "^12.38.0",
+    "i18next": "23.16.8",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-i18next": "15.1.4",
+    "react-router-dom": "6.28.1",
+    "react-scroll": "^1.9.3",
+    "tailwind-merge": "2.6.0",
+    "zustand": "4.5.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "@types/react": "18.3.17",
+    "@types/react-dom": "18.3.5",
+    "@types/react-scroll": "^1.8.10",
+    "@vitejs/plugin-react": "4.3.4",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.49",
+    "tailwindcss": "3.4.17",
+    "tailwindcss-rtl": "0.9.0",
+    "typescript": "5.4.5",
+    "vite": "5.4.11",
+    "vite-plugin-pwa": "0.20.5"
+  }
+}

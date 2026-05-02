@@ -1,0 +1,1025 @@
+{
+  "common": {
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "loading": "جارٍ التحميل",
+    "offline": "أنت غير متصل الآن. سيعرض موعد بيانات الروزنامة والعملاء المخزنة عند توفرها.",
+    "error": "حدث خطأ ما",
+    "toggleToEnglish": "EN",
+    "toggleToArabic": "عربي",
+    "brandArabic": "موعد",
+    "brandEnglish": "Mawid"
+  },
+  "auth": {
+    "enterEmail": "أدخل البريد الإلكتروني",
+    "enterOtp": "أدخل رمز التحقق",
+    "loginTitle": "تسجيل الدخول",
+    "loginSubtitle": "دخول سريع عبر البريد الإلكتروني لأصحاب الأعمال في لبنان مع تجربة بسيطة وآمنة.",
+    "emailPlaceholder": "owner@example.com",
+    "continue": "إرسال الرمز",
+    "sideEyebrow": "تسجيل الدخول عبر البريد الإلكتروني",
+    "emailHelp": "أدخل البريد الإلكتروني الخاص بصاحب النشاط وسنرسل رمز تحقق من 6 أرقام.",
+    "otpHelp": "أدخل الرمز المكوّن من 6 أرقام الذي وصلك عبر البريد الإلكتروني لإكمال تسجيل الدخول.",
+    "supportText": "يتم استخدام البريد الإلكتروني للدخول إلى حساب المالك، بينما يبقى رقم الهاتف مخصصًا لتواصل العملاء ورسائل واتساب.",
+    "emailHint": "استخدم البريد الإلكتروني الذي تريد الاعتماد عليه لتسجيل دخول المالك.",
+    "sendingCode": "جارٍ إرسال الرمز...",
+    "verifyingCode": "جارٍ التحقق من الرمز...",
+    "codeSentTo": "أرسلنا الرمز إلى {{email}}",
+    "mockCodeLabel": "رمز الاختبار الحالي هو: {{code}}",
+    "resendCode": "إعادة إرسال الرمز",
+    "resendIn": "إعادة الإرسال خلال {{seconds}} ثانية",
+    "changeEmail": "تعديل البريد الإلكتروني",
+    "errors": {
+      "invalidEmail": "يرجى إدخال بريد إلكتروني صحيح.",
+      "apiUnavailable": "خدمة الـ API لا تعمل على localhost:3000. شغّل الباكند ثم حاول مرة أخرى.",
+      "sendFailed": "تعذر إرسال رمز التحقق الآن. حاول مرة أخرى.",
+      "verifyFailed": "تعذر التحقق من الرمز. حاول مرة أخرى."
+    }
+  },
+  "booking": {
+    "selectService": "اختر الخدمة",
+    "selectStaff": "اختر الموظف",
+    "selectTime": "اختر الوقت",
+    "confirmBooking": "تأكيد الحجز"
+  },
+  "publicBooking": {
+    "loading": "جارٍ تحميل صفحة الحجز...",
+    "loadingSlots": "جارٍ التحقق من المواعيد المتاحة...",
+    "eyebrow": "الحجز الإلكتروني",
+    "hero": "اختاري الخدمة المناسبة، حددي الموظف أو اتركي لنا الاختيار، ثم أكدي موعدك خلال خطوات سريعة وواضحة.",
+    "title": "احجزي موعدك",
+    "progressTitle": "خطوات الحجز",
+    "steps": {
+      "step1": "1. الخدمة",
+      "step2": "2. الموظف",
+      "step3": "3. التاريخ والوقت",
+      "step4": "4. بياناتك"
+    },
+    "stageTitles": {
+      "step1": "اختاري الخدمة المناسبة لك",
+      "step2": "اختاري الموظف المفضل لديك",
+      "step3": "حددي اليوم والوقت المناسب",
+      "step4": "أكدي بيانات الحجز"
+    },
+    "stageDescriptions": {
+      "step1": "كل بطاقة تعرض مدة الخدمة وسعرها بالدولار مع قيمة الليرة المقابلة لتبقى الصورة واضحة من البداية.",
+      "step2": "يمكنك اختيار موظف معين أو ترك الموعد لأول شخص متاح من الفريق.",
+      "step3": "نعرض فقط المواعيد التي تبقى متاحة بعد احتساب ساعات العمل والفواصل والحجوزات الحالية.",
+      "step4": "أدخلي اسمك ورقم واتساب ليصلك تأكيد الحجز مباشرة."
+    },
+    "info": {
+      "address": "العنوان",
+      "whatsapp": "واتساب",
+      "pending": "يظهر بعد التأكيد"
+    },
+    "labels": {
+      "minutes": "{{count}} دقيقة",
+      "noEnglishName": "بدون اسم إنجليزي"
+    },
+    "noPreference": {
+      "title": "بدون تفضيل",
+      "description": "اعرضي لي أول المواعيد المتاحة لدى كامل الفريق."
+    },
+    "form": {
+      "name": "الاسم",
+      "phone": "رقم واتساب"
+    },
+    "summary": {
+      "service": "الخدمة",
+      "staff": "الموظف",
+      "date": "التاريخ",
+      "time": "الوقت"
+    },
+    "actions": {
+      "edit": "تعديل",
+      "confirm": "تأكيد الحجز",
+      "submitting": "جارٍ التأكيد..."
+    },
+    "emptySlots": "لا توجد مواعيد متاحة في هذا اليوم. جرّبي يوماً آخر أو موظفاً مختلفاً.",
+    "success": {
+      "eyebrow": "تم تأكيد الحجز",
+      "title": "تم حجز موعدك بنجاح",
+      "description": "ملخص الحجز جاهز الآن وسيصل تأكيد واتساب خلال لحظات.",
+      "addToCalendar": "أضف إلى التقويم",
+      "confirmationPending": "تم تثبيت الحجز لكن تعذر إرسال رسالة واتساب في هذه اللحظة."
+    },
+    "closed": {
+      "eyebrow": "الحجز متوقف",
+      "title": "الحجز الإلكتروني مغلق حاليًا",
+      "description": "أوقف النشاط الحجز الإلكتروني مؤقتًا. استخدم بيانات التواصل أدناه للوصول إلى الفريق مباشرة.",
+      "messageLabel": "الرسالة الحالية للعملاء",
+      "defaultMessage": "الحجز الإلكتروني متوقف حاليًا. الرجاء الاتصال بنا أو مراسلتنا عبر واتساب.",
+      "contactAction": "افتح واتساب",
+      "mapsAction": "افتح Google Maps"
+    },
+    "errors": {
+      "loadFailed": "تعذر تحميل صفحة الحجز الآن.",
+      "slotsFailed": "تعذر تحميل المواعيد المتاحة الآن.",
+      "submitFailed": "تعذر تأكيد الحجز الآن."
+    }
+  },
+  "home": {
+    "eyebrow": "منصة حجز عبر واتساب للبنان",
+    "title": "مواعيد واضحة من أول لمسة",
+    "titleEnglish": "Booking Confirmation",
+    "description": "موعد يساعد الصالونات والعيادات والحلاقين في لبنان على تقديم تجربة حجز عربية أولاً، مع وجود الإنجليزية كسطر ثانوي واضح للعملاء الذين يفضّلون التصفح باللغتين.",
+    "descriptionEnglish": "Arabic-first appointment booking built for Lebanon with a WhatsApp-native flow.",
+    "cta": "ابدأ الآن",
+    "cards": {
+      "authTitle": "دخول عبر البريد الإلكتروني",
+      "authEnglish": "Email Login",
+      "authBody": "تسجيل سريع لأصحاب الأعمال باستخدام البريد الإلكتروني مع إبقاء واتساب مخصصًا لتواصل العملاء.",
+      "authBodyEnglish": "Fast owner authentication with email-based verification.",
+      "servicesTitle": "اختيار الخدمة والموظف",
+      "servicesEnglish": "Service And Staff Selection",
+      "servicesBody": "مسار واضح ينقل العميل من الخدمة إلى الموظف ثم إلى الوقت المناسب بخطوات قصيرة ومفهومة.",
+      "servicesBodyEnglish": "A clear flow for selecting services, staff, and the right time slot.",
+      "foundationTitle": "واجهة جاهزة للعمل",
+      "foundationEnglish": "Production Foundation",
+      "foundationBody": "الصفحة الرئيسية تعكس الآن تجربة ثنائية اللغة بشكل أوضح مع تخطيط متجاوب واتجاه قراءة مناسب لكل لغة.",
+      "foundationBodyEnglish": "PWA, RTL, and shared API foundations are ready for the next sprint."
+    }
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "homeEnglish": "Home",
+    "login": "الدخول",
+    "loginEnglish": "Login"
+  },
+  "status": {
+    "readyTitle": "جاهز للحجز الثنائي اللغة",
+    "readyEnglish": "Ready To Book",
+    "readyBody": "عند اختيار العربية تصبح هي السطر الأساسي، وتبقى الإنجليزية كسطر ثانوي واضح لمن يريد قراءة النسختين معاً.",
+    "readyBodyEnglish": "The bilingual booking foundation is ready with Arabic kept as the dominant language."
+  },
+  "wizard": {
+    "loading": "جارٍ تحميل إعدادات النشاط...",
+    "eyebrow": "إعداد النشاط",
+    "title": "لنجهّز نشاطك خلال أربع خطوات",
+    "subtitle": "أدخل بيانات النشاط الأساسية، ساعات العمل، ومعلومات الوصول حتى يكون حسابك جاهزًا للعمل من أول يوم.",
+    "steps": {
+      "step1Title": "الخطوة 1: هوية النشاط",
+      "step1Description": "اسم النشاط، النوع، والمحافظة.",
+      "step2Title": "الخطوة 2: ساعات العمل",
+      "step2Description": "تحديد الأيام المفتوحة وأوقات العمل لكل يوم.",
+      "step3Title": "الخطوة 3: الوصول والتواصل",
+      "step3Description": "رقم الهاتف، الخط الأرضي، صفحات السوشال ميديا، رابط الخرائط، والعنوان.",
+      "step4Title": "الخطوة 4: المراجعة والإنهاء",
+      "step4Description": "تأكد من كل التفاصيل قبل فتح لوحة التحكم."
+    },
+    "fields": {
+      "logo": "شعار النشاط",
+      "logoPlaceholder": "شعار",
+      "logoHint": "اختر صورة واضحة ليظهر الشعار في ترويسة لوحة التحكم.",
+      "nameAr": "اسم النشاط بالعربية",
+      "nameEn": "اسم النشاط بالإنجليزية",
+      "type": "نوع النشاط",
+      "governorate": "المحافظة",
+      "openTime": "من الساعة",
+      "closeTime": "إلى الساعة",
+      "phone": "رقم الهاتف",
+      "landline": "الخط الأرضي",
+      "landlineHint": "اختياري",
+      "instagramPageName": "اسم صفحة إنستغرام",
+      "facebookName": "اسم صفحة فيسبوك",
+      "tiktokPage": "اسم صفحة تيك توك",
+      "socialOptionalHint": "اختياري",
+      "googleMapsUrl": "رابط Google Maps",
+      "address": "العنوان"
+    },
+    "types": {
+      "salon": "صالون",
+      "barbershop": "حلاقة رجالية",
+      "clinic": "عيادة",
+      "dental": "عيادة أسنان",
+      "physiotherapy": "علاج فيزيائي",
+      "nutritionClinic": "عيادة تغذية",
+      "tattooStudio": "ستوديو تاتو",
+      "tutoringCenter": "مركز دروس أو كوتشينغ",
+      "nailStudio": "ستوديو أظافر",
+      "spa": "سبا",
+      "other": "أخرى"
+    },
+    "governorates": {
+      "beirut": "بيروت",
+      "mountLebanon": "جبل لبنان",
+      "north": "الشمال",
+      "akkar": "عكار",
+      "bekaa": "البقاع",
+      "baalbekHermel": "بعلبك الهرمل",
+      "south": "الجنوب",
+      "nabatieh": "النبطية"
+    },
+    "days": {
+      "sunday": "الأحد",
+      "monday": "الاثنين",
+      "tuesday": "الثلاثاء",
+      "wednesday": "الأربعاء",
+      "thursday": "الخميس",
+      "friday": "الجمعة",
+      "saturday": "السبت"
+    },
+    "hours": {
+      "openToggle": "اليوم مفتوح",
+      "openDay": "يوم عمل",
+      "closedDay": "مغلق"
+    },
+    "review": {
+      "title": "مراجعة الإعدادات",
+      "subtitle": "بمجرد الإنهاء سيتم تحويلك مباشرة إلى لوحة التحكم مع تفعيل بيانات النشاط الأساسية.",
+      "phone": "رقم الهاتف",
+      "landline": "الخط الأرضي",
+      "businessName": "اسم النشاط",
+      "businessType": "نوع النشاط",
+      "governorate": "المحافظة",
+      "instagramPageName": "اسم صفحة إنستغرام",
+      "facebookName": "اسم صفحة فيسبوك",
+      "tiktokPage": "اسم صفحة تيك توك",
+      "maps": "رابط الخرائط",
+      "address": "العنوان",
+      "notProvided": "غير مضاف"
+    },
+    "actions": {
+      "back": "السابق",
+      "next": "التالي",
+      "finish": "إنهاء الإعداد",
+      "saving": "جارٍ الحفظ..."
+    },
+    "errors": {
+      "loadFailed": "تعذر تحميل بيانات الإعداد الآن.",
+      "nameRequired": "يرجى إدخال اسم النشاط بالعربية.",
+      "governorateRequired": "يرجى اختيار المحافظة.",
+      "phoneRequired": "يرجى إدخال رقم الهاتف.",
+      "invalidWorkingHours": "يرجى التأكد من أن وقت الإغلاق بعد وقت الفتح في كل يوم مفتوح.",
+      "saveFailed": "تعذر حفظ إعدادات النشاط. حاول مرة أخرى."
+    }
+  },
+  "dashboard": {
+    "nav": {
+      "home": "الرئيسية",
+      "calendar": "الروزنامة",
+      "services": "الخدمات",
+      "staff": "الموظفون",
+      "clients": "العملاء",
+      "settings": "الإعدادات"
+    },
+    "shell": {
+      "ownerSpace": "مساحة صاحب النشاط",
+      "readyToRun": "جاهز للانطلاق",
+      "soon": "قريبًا",
+      "logout": "تسجيل الخروج",
+      "overview": "نظرة عامة",
+      "ownerAccount": "حساب المالك"
+    },
+    "home": {
+      "eyebrow": "لوحة التحكم",
+      "title": "أهلًا بك في {{name}}",
+      "description": "راقب أداء اليوم، حدّد ساعات الذروة، وتابع الغيابات والخدمات الأقوى من شاشة واحدة واضحة.",
+      "empty": "لا توجد بيانات بعد لهذه الفترة.",
+      "today": {
+        "appointments": "مواعيد اليوم",
+        "revenue": "إيراد اليوم",
+        "weekRevenue": "إيراد هذا الأسبوع",
+        "noShowRate": "نسبة الغياب هذا الشهر",
+        "noShowMeta": "{{missed}} حالات غياب من أصل {{total}} موعد منتهٍ"
+      },
+      "weekRevenue": {
+        "title": "إيراد هذا الأسبوع",
+        "description": "الحجوزات المكتملة فقط من الاثنين إلى الأحد."
+      },
+      "topServices": {
+        "title": "أفضل 5 خدمات هذا الشهر",
+        "description": "مرتبة حسب عدد الحجوزات المكتملة.",
+        "bookings": "{{count}} حجوزات"
+      },
+      "noShow": {
+        "title": "مؤشر الغياب",
+        "description": "نسبة هذا الشهر حتى اليوم بناءً على المواعيد المنتهية.",
+        "rate": "نسبة الغياب",
+        "counter": "{{missed}} / {{total}} موعد"
+      },
+      "heatmap": {
+        "title": "خريطة ساعات الذروة",
+        "description": "كثافة الحجوزات خلال هذا الشهر حسب اليوم والساعة."
+      },
+      "errors": {
+        "loadFailed": "تعذر تحميل لوحة التحليلات الآن."
+      }
+    },
+    "clients": {
+      "eyebrow": "إدارة العملاء",
+      "title": "اعرف من يعود إليك باستمرار",
+      "description": "ابحث بالاسم أو الهاتف، راجع سجل الزيارات، واحتفظ بملاحظات خاصة لكل عميل.",
+      "searchPlaceholder": "ابحث باسم العميل أو رقم الهاتف",
+      "totalLabel": "العملاء",
+      "emptyTitle": "لا يوجد عملاء بعد",
+      "emptyDescription": "سيظهر العملاء هنا تلقائيًا عند إنشاء الحجوزات.",
+      "lastVisit": "آخر زيارة: {{date}}",
+      "never": "لا توجد زيارات بعد",
+      "cards": {
+        "visits": "الزيارات",
+        "completed": "المكتملة",
+        "noShows": "الغيابات"
+      },
+      "status": {
+        "confirmed": "مؤكد",
+        "completed": "مكتمل",
+        "no_show": "لم يحضر",
+        "cancelled": "ملغى",
+        "none": "من دون حجوزات"
+      },
+      "actions": {
+        "previous": "السابق",
+        "next": "التالي"
+      },
+      "pagination": "الصفحة {{page}} من {{totalPages}}",
+      "errors": {
+        "loadFailed": "تعذر تحميل قائمة العملاء الآن."
+      }
+    },
+    "clientProfile": {
+      "back": "العودة إلى العملاء",
+      "eyebrow": "ملف العميل",
+      "lastVisit": "آخر زيارة: {{date}}",
+      "cards": {
+        "totalVisits": "إجمالي الزيارات",
+        "completedVisits": "المكتملة",
+        "confirmedVisits": "المؤكدة القادمة",
+        "noShows": "الغيابات"
+      },
+      "notes": {
+        "title": "ملاحظات خاصة",
+        "description": "هذه الملاحظات تظهر لفريقك فقط.",
+        "placeholder": "أضف التفضيلات، التنبيهات، الحساسية، الموظف المفضل، أو أي معلومة مفيدة قبل الزيارة القادمة.",
+        "blurHint": "يحفظ عند الخروج من الحقل",
+        "saving": "جارٍ الحفظ..."
+      },
+      "visits": {
+        "title": "سجل الزيارات",
+        "description": "الخدمات، الموظفون، الحالات، والملاحظات في كل موعد.",
+        "price": "سعر الخدمة"
+      },
+      "feedback": {
+        "notesSaved": "تم حفظ ملاحظات العميل."
+      },
+      "errors": {
+        "loadFailed": "تعذر تحميل ملف العميل الآن.",
+        "notesSaveFailed": "تعذر حفظ ملاحظات العميل الآن."
+      }
+    },
+    "settings": {
+      "eyebrow": "إعدادات النشاط",
+      "title": "اضبط كيف تتصرف صفحة الحجز",
+      "description": "حدّث هوية النشاط العامة، ساعات العمل، قواعد الحجز، ورسالة الإغلاق التي يراها العميل من صفحة إعدادات واحدة جاهزة للإطلاق.",
+      "loading": "جارٍ تحميل الإعدادات...",
+      "publicBookingLink": "رابط صفحة الحجز",
+      "notAvailable": "غير متاح بعد",
+      "notProvided": "غير مضاف",
+      "bookingStatus": {
+        "title": "حالة الحجز",
+        "open": "مفتوح للحجز الإلكتروني",
+        "closed": "مغلق مع رسالة تواصل"
+      },
+      "identity": {
+        "title": "هوية الصفحة العامة",
+        "description": "حافظ على ظهور صفحة الحجز بشكل مرتب عبر الاسم والشعار والعنوان ورابط الخرائط واسم إنستغرام.",
+        "badge": "ملف مباشر",
+        "logoHint": "ارفع شعارًا واضحًا ليظهر بثقة في أعلى اللوحة وصفحة الحجز العامة."
+      },
+      "bookingControls": {
+        "title": "قواعد الحجز",
+        "description": "اختر ما إذا كان بإمكان العملاء الحجز الآن، واضبط نافذة الحجز والفاصل الزمني الذي يحمي الجدول.",
+        "openToggle": "استقبال الحجوزات الإلكترونية",
+        "openHint": "عند إيقاف الحجز الإلكتروني ستتوقف خطوات الحجز العامة وتظهر رسالتك العربية المخصّصة بدلًا منها.",
+        "closedMessage": "رسالة الإغلاق بالعربية",
+        "closedMessagePlaceholder": "الحجز الإلكتروني متوقف حاليًا. الرجاء الاتصال بنا أو مراسلتنا عبر واتساب.",
+        "closedMessageHint": "تظهر هذه الرسالة في صفحة الحجز العامة عندما يكون الحجز الإلكتروني مغلقًا.",
+        "advanceDays": "حد الحجز المسبق بالأيام",
+        "advanceDaysHint": "لن يتمكن العميل من الحجز بعد هذا العدد من الأيام المقبلة.",
+        "bufferMinutes": "الفاصل بين المواعيد",
+        "bufferMinutesHint": "أضف وقت تجهيز أو ترتيب بعد كل موعد.",
+        "bufferOption": "{{count}} دقيقة"
+      },
+      "workingHours": {
+        "title": "ساعات العمل",
+        "description": "تسري التعديلات فورًا على المواعيد المستقبلية من دون التأثير على الحجوزات المؤكدة سابقًا."
+      },
+      "snapshot": {
+        "title": "لقطة سريعة",
+        "tier": "فئة الاشتراك",
+        "billingDate": "تاريخ الفاتورة التالية",
+        "whatsappUsage": "استخدام واتساب هذا الشهر"
+      },
+      "billing": {
+        "tiers": {
+          "solo": "فردي",
+          "salon": "صالون",
+          "clinic": "عيادة",
+          "chain": "سلسلة"
+        },
+        "notScheduled": "غير محدد بعد"
+      },
+      "hint": {
+        "title": "عادة تشغيلية مفيدة",
+        "description": "راجع هذه الصفحة كلما تغيّرت ساعات العمل أو ضغط الحجوزات أو بيانات التواصل في الاستقبال حتى يرى العميل دائمًا نفس الواقع الذي يعمل عليه فريقك."
+      },
+      "preview": {
+        "title": "ملخص الصفحة العامة",
+        "address": "العنوان",
+        "instagram": "إنستغرام",
+        "bookingRules": "قواعد الحجز",
+        "rulesSummary": "يمكن للعملاء الحجز حتى {{advanceDays}} يومًا مسبقًا مع فاصل {{bufferMinutes}} دقيقة بين المواعيد."
+      },
+      "actions": {
+        "save": "حفظ التعديلات",
+        "saving": "جارٍ الحفظ..."
+      },
+      "feedback": {
+        "saved": "تم تحديث إعدادات النشاط بنجاح."
+      },
+      "errors": {
+        "nameRequired": "يرجى إدخال اسم النشاط بالعربية.",
+        "loadFailed": "تعذر تحميل إعدادات النشاط الآن.",
+        "invalidWorkingHours": "تأكد من أن وقت الإغلاق يأتي بعد وقت الافتتاح في كل يوم مفتوح.",
+        "saveFailed": "تعذر حفظ بيانات النشاط الآن."
+      }
+    },
+    "calendar": {
+      "loading": "جارٍ تحميل الروزنامة...",
+      "eyebrow": "روزنامة المالك",
+      "title": "إدارة المواعيد ساعة بساعة",
+      "description": "راقب الحجوزات وأوقات الإغلاق في عرض يومي أو أسبوعي، حرّك المواعيد بالسحب، وأضف الحجوزات السريعة من نفس اللوحة.",
+      "longPressHint": "اضغط مطولاً أو استخدم الزر الأيمن على أي فترة لحجز وقت بسرعة.",
+      "stats": {
+        "bookings": "الحجوزات الظاهرة",
+        "confirmed": "الحجوزات المؤكدة",
+        "blocks": "الأوقات المحجوزة"
+      },
+      "views": {
+        "day": "عرض اليوم",
+        "week": "عرض الأسبوع"
+      },
+      "filters": {
+        "allStaff": "كل الموظفين"
+      },
+      "labels": {
+        "blockedTime": "وقت محجوز",
+        "allStaff": "كل الموظفين"
+      },
+      "status": {
+        "confirmed": "مؤكد",
+        "completed": "مكتمل",
+        "no_show": "لم يحضر",
+        "cancelled": "ملغى"
+      },
+      "actions": {
+        "walkIn": "أضف حجزاً سريعاً",
+        "previous": "السابق",
+        "next": "التالي",
+        "close": "إغلاق",
+        "complete": "إنهاء",
+        "noShow": "عدم الحضور",
+        "cancelBooking": "إلغاء الحجز",
+        "reschedule": "إعادة الجدولة",
+        "saveReschedule": "حفظ الوقت الجديد",
+        "deleteBlock": "حذف الوقت المحجوز",
+        "saveWalkIn": "إنشاء الحجز",
+        "saveBlock": "حفظ الوقت المحجوز"
+      },
+      "sheet": {
+        "bookingEyebrow": "تفاصيل الموعد",
+        "blockEyebrow": "وقت محجوز",
+        "time": "الوقت",
+        "staff": "الموظف",
+        "phone": "الهاتف",
+        "price": "السعر"
+      },
+      "form": {
+        "walkInEyebrow": "حجز سريع",
+        "walkInTitle": "أضف موعداً فورياً",
+        "blockEyebrow": "إغلاق وقت",
+        "blockTitle": "احجز وقتاً على الروزنامة",
+        "clientName": "اسم العميل",
+        "clientPhone": "رقم واتساب",
+        "date": "التاريخ",
+        "time": "الوقت",
+        "startTime": "وقت البداية",
+        "endTime": "وقت النهاية",
+        "selectService": "اختر الخدمة",
+        "selectStaff": "اختر الموظف",
+        "notes": "ملاحظات",
+        "note": "السبب أو الملاحظة"
+      },
+      "feedback": {
+        "rescheduled": "تمت إعادة جدولة الموعد وتم إرسال إشعار واتساب للعميل.",
+        "rescheduledWithoutWhatsapp": "تمت إعادة جدولة الموعد لكن تعذر إرسال إشعار واتساب.",
+        "walkInCreated": "تم إنشاء الحجز بنجاح.",
+        "walkInCreatedWithoutWhatsapp": "تم إنشاء الحجز لكن تعذر إرسال التأكيد عبر واتساب.",
+        "blockCreated": "تم إضافة الوقت المحجوز إلى الروزنامة.",
+        "blockDeleted": "تم حذف الوقت المحجوز.",
+        "status": {
+          "completed": "تم تعليم الموعد كمكتمل.",
+          "no_show": "تم تعليم الموعد كعدم حضور.",
+          "cancelled": "تم إلغاء الموعد."
+        }
+      },
+      "errors": {
+        "loadFailed": "تعذر تحميل الروزنامة الآن.",
+        "statusFailed": "تعذر تحديث حالة الموعد الآن.",
+        "rescheduleFailed": "تعذر إعادة جدولة الموعد الآن.",
+        "walkInFailed": "تعذر إنشاء الحجز السريع الآن.",
+        "blockFailed": "تعذر حجز هذا الوقت الآن.",
+        "blockDeleteFailed": "تعذر حذف الوقت المحجوز الآن."
+      }
+    },
+    "services": {
+      "loading": "جارٍ تحميل الخدمات...",
+      "eyebrow": "الخدمات",
+      "title": "إدارة قائمة الخدمات",
+      "description": "أنشئ كتالوج الحجز، حدّد الأسعار بالدولار، راجع قيمة الليرة المقابلة، واختر الموظفين القادرين على تنفيذ كل خدمة.",
+      "listTitle": "قائمة الخدمات",
+      "listDescription": "يمكنك سحب الخدمات لإعادة ترتيبها في تدفق الحجز مع إبقاء الخدمات غير المفعلة محفوظة لوقت لاحق.",
+      "dragHint": "اسحب البطاقات أو استخدم أزرار النقل لإعادة الترتيب.",
+      "emptyTitle": "لا توجد خدمات بعد",
+      "emptyDescription": "أضف أول خدمة حتى تبدأ قائمة الحجز بالتشكّل.",
+      "stats": {
+        "total": "إجمالي الخدمات",
+        "active": "الخدمات المفعلة",
+        "staff": "الموظفون النشطون"
+      },
+      "status": {
+        "active": "مفعلة",
+        "inactive": "غير مفعلة"
+      },
+      "cards": {
+        "duration": "المدة",
+        "durationValue": "{{count}} دقيقة",
+        "price": "السعر",
+        "staff": "الموظفون المربوطون"
+      },
+      "form": {
+        "create": "إضافة خدمة",
+        "editing": "تعديل خدمة",
+        "newTitle": "خدمة جديدة",
+        "nameAr": "اسم الخدمة بالعربية",
+        "nameEn": "اسم الخدمة بالإنجليزية",
+        "duration": "المدة بالدقائق",
+        "priceUsd": "السعر بالدولار",
+        "depositUsd": "العربون بالدولار",
+        "depositOptional": "اترك الحقل فارغًا إذا لم يكن هناك عربون.",
+        "active": "ظاهرة في الحجز",
+        "activeHint": "الخدمة غير المفعلة تبقى محفوظة لكنها تختفي من صفحة الحجز العامة.",
+        "staffAssignments": "تعيين الموظفين",
+        "staffAssignmentsHint": "اختر من يستطيع تنفيذ هذه الخدمة.",
+        "noEnglishName": "بدون اسم إنجليزي"
+      },
+      "actions": {
+        "new": "خدمة جديدة",
+        "clear": "مسح",
+        "close": "إغلاق",
+        "edit": "تعديل الخدمة",
+        "save": "حفظ الخدمة",
+        "saving": "جارٍ الحفظ...",
+        "archive": "أرشفة الخدمة",
+        "delete": "حذف الخدمة",
+        "view": "عرض الخدمة",
+        "moveUp": "نقل للأعلى",
+        "moveDown": "نقل للأسفل",
+        "activate": "تفعيل",
+        "deactivate": "إيقاف"
+      },
+      "view": {
+        "eyebrow": "تفاصيل الخدمة",
+        "nameAr": "اسم الخدمة بالعربية",
+        "nameEn": "اسم الخدمة بالإنجليزية",
+        "duration": "المدة بالدقائق",
+        "bookingVisibility": "الظهور في الحجز",
+        "visible": "ظاهرة في الحجز",
+        "hidden": "مخفية من الحجز",
+        "priceUsd": "السعر بالدولار",
+        "depositUsd": "العربون بالدولار",
+        "noDeposit": "لا يوجد عربون",
+        "staffAssignments": "تعيين الموظفين",
+        "noStaffAssigned": "لا يوجد موظفون معينون بعد"
+      },
+      "feedback": {
+        "created": "تم إنشاء الخدمة بنجاح.",
+        "updated": "تم تحديث الخدمة بنجاح.",
+        "activated": "أصبحت الخدمة مفعلة من جديد.",
+        "deactivated": "تم إخفاء الخدمة من الحجز.",
+        "deleted": "تمت إزالة الخدمة من القائمة.",
+        "archived": "تمت أرشفة الخدمة.",
+        "orderSaved": "تم حفظ ترتيب الخدمات."
+      },
+      "errors": {
+        "loadFailed": "تعذر تحميل الخدمات الآن.",
+        "saveFailed": "تعذر حفظ الخدمة الآن.",
+        "archiveFailed": "تعذر أرشفة الخدمة الآن.",
+        "reorderFailed": "تعذر تحديث ترتيب الخدمات الآن."
+      }
+    },
+    "staff": {
+      "loading": "جارٍ تحميل الموظفين...",
+      "eyebrow": "الموظفون",
+      "title": "إدارة الفريق والجداول",
+      "description": "أضف أعضاء الفريق، اربط كل شخص بالخدمات المناسبة، وحدد ما إذا كان يعمل وفق ساعات النشاط أو وفق جدول خاص به.",
+      "listTitle": "قائمة الموظفين",
+      "listDescription": "يمكن لـ {{name}} الآن تنظيم من يظهر في الحجز وكيف يتصرف كل جدول أثناء احتساب المواعيد المتاحة.",
+      "emptyTitle": "لا يوجد موظفون بعد",
+      "emptyDescription": "أضف أول موظف لبدء تعيين الخدمات وساعات العمل.",
+      "businessHoursTitle": "ساعات عمل النشاط الحالية",
+      "hoursSummary": "من {{open}} إلى {{close}}",
+      "closed": "مغلق",
+      "usesBusinessHours": "يعتمد ساعات النشاط",
+      "customSchedule": "جدول مخصص",
+      "noPhone": "لا يوجد رقم هاتف",
+      "status": {
+        "active": "مفعل",
+        "inactive": "غير مفعل"
+      },
+      "stats": {
+        "total": "إجمالي الموظفين",
+        "active": "الموظفون المفعّلون",
+        "customSchedule": "الجداول المخصصة"
+      },
+      "cards": {
+        "phone": "الهاتف",
+        "services": "الخدمات المعيّنة",
+        "status": "الحالة"
+      },
+      "form": {
+        "create": "إضافة موظف",
+        "editing": "تعديل موظف",
+        "newTitle": "موظف جديد",
+        "nameAr": "الاسم بالعربية",
+        "nameEn": "الاسم بالإنجليزية",
+        "phone": "رقم الهاتف",
+        "photoUrl": "رابط الصورة",
+        "active": "متاح للحجز",
+        "activeHint": "الموظف غير المفعّل يبقى محفوظًا ويمكن إخفاؤه من الاختيار.",
+        "useBusinessHours": "استخدام ساعات النشاط",
+        "useBusinessHoursHint": "أوقف هذا الخيار إذا أردت جدولًا أسبوعيًا خاصًا.",
+        "serviceAssignments": "تعيين الخدمات",
+        "serviceAssignmentsHint": "اختر الخدمات التي يستطيع هذا الموظف تنفيذها.",
+        "scheduleTitle": "الجدول الأسبوعي",
+        "scheduleUsesBusinessHours": "هذا الموظف يعتمد حاليًا جدول النشاط.",
+        "scheduleCustom": "يمكنك تعديل كل يوم في الأسفل.",
+        "openDay": "اليوم مفتوح",
+        "noEnglishName": "بدون اسم إنجليزي"
+      },
+      "actions": {
+        "new": "موظف جديد",
+        "clear": "مسح",
+        "close": "إغلاق",
+        "edit": "تعديل الموظف",
+        "save": "حفظ الموظف",
+        "saving": "جارٍ الحفظ...",
+        "archive": "أرشفة الموظف",
+        "delete": "حذف الموظف",
+        "view": "عرض الموظف",
+        "activate": "تفعيل",
+        "deactivate": "إيقاف"
+      },
+      "view": {
+        "eyebrow": "تفاصيل الموظف",
+        "nameAr": "الاسم بالعربية",
+        "nameEn": "الاسم بالإنجليزية",
+        "phone": "رقم الهاتف",
+        "bookingVisibility": "الظهور في الحجز",
+        "visible": "ظاهر في الحجز",
+        "hidden": "مخفي من الحجز",
+        "scheduleMode": "نوع الجدول",
+        "photoUrl": "رابط الصورة",
+        "noPhoto": "لا يوجد رابط صورة",
+        "serviceAssignments": "تعيين الخدمات",
+        "noServicesAssigned": "لا توجد خدمات معينة بعد",
+        "workingHours": "ساعات العمل"
+      },
+      "feedback": {
+        "created": "تم إنشاء الموظف بنجاح.",
+        "updated": "تم تحديث الموظف بنجاح.",
+        "activated": "أصبح الموظف مفعّلًا من جديد.",
+        "deactivated": "تم إخفاء الموظف من الحجز.",
+        "deleted": "تمت إزالة الموظف من القائمة.",
+        "archived": "تمت أرشفة الموظف."
+      },
+      "errors": {
+        "loadFailed": "تعذر تحميل صفحة الموظفين الآن.",
+        "saveFailed": "تعذر حفظ بيانات الموظف الآن.",
+        "archiveFailed": "تعذر أرشفة الموظف الآن."
+      }
+    }
+  },
+  "landing": {
+    "header": {
+      "howItWorks": "How it works",
+      "features": "Features",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "seeDemo": "See demo",
+      "startFree": "Start free",
+      "menu": "القائمة"
+    },
+    "hero": {
+      "eyebrowAr": "مصنوع للبنان",
+      "eyebrowEn": "Built for Lebanon",
+      "titleAr": "خلّص من الحجوزات على الواتساب.",
+      "titleEn": "Stop managing bookings on WhatsApp. Let Mawid handle it.",
+      "bodyAr": "موعد يرسل تأكيدات الحجز والتذكيرات تلقائياً على الواتساب، يدير جداول فريقك، ويمنع الحجوزات المزدوجة — بدون ما تحرك إصبعك.",
+      "bodyEn": "Mawid sends booking confirmations and reminders automatically via WhatsApp, manages your team schedule, and prevents double-bookings — without you lifting a finger.",
+      "primaryCta": "ابدأ مجاناً",
+      "primaryNote": "Start free · No credit card",
+      "secondaryCta": "شوف الديمو",
+      "trustPills": ["عربي + English", "واتساب مباشر", "بدون تطبيق", "موبايل فريندلي", "مجاني للبداية"],
+      "mockup": {
+        "confirmationTitleAr": "تأكيد الحجز",
+        "confirmationTitleEn": "Booking confirmation",
+        "salonName": "Salon Rita Beirut",
+        "serviceLine": "Hair Color · Rita Khalil",
+        "dateLabel": "التاريخ",
+        "timeLabel": "الوقت",
+        "staffLabel": "الموظفة",
+        "staffName": "ريتا خليل",
+        "notificationTitle": "New booking",
+        "notificationBody": "Rita Khalil — Hair color — Tomorrow 3pm"
+      }
+    },
+    "socialProof": {
+      "items": [
+        "Arabic-first platform",
+        "WhatsApp Business API certified",
+        "No double-bookings guaranteed",
+        "Works on any phone, no app needed",
+        "Lebanese-built and supported"
+      ]
+    },
+    "howItWorks": {
+      "titleAr": "كيف يشتغل موعد؟",
+      "titleEn": "How does Mawid work?",
+      "steps": [
+        {
+          "heading": "سجّل نشاطك التجاري",
+          "bodyAr": "أضف اسم الصالون، ساعات العمل، والخدمات اللي بتقدمها — بالعربي أو الإنجليزي",
+          "bodyEn": "Add your salon name, working hours, and services — in Arabic or English"
+        },
+        {
+          "heading": "أضف فريقك والمواعيد المتاحة",
+          "bodyAr": "كل موظف عنده جدوله الخاص، والزبائن بيشوفوا بس الأوقات الفاضية",
+          "bodyEn": "Each staff member has their own schedule. Customers only see available slots."
+        },
+        {
+          "heading": "شارك رابط الحجز وموعد يكمّل الباقي",
+          "bodyAr": "تأكيدات وتذكيرات واتساب تلقائية — بدون ما ترد على أي رسالة",
+          "bodyEn": "Automatic WhatsApp confirmations and reminders — without replying to a single message"
+        }
+      ]
+    },
+    "whySwitch": {
+      "titleAr": "ليش الصالونات تتركها الواتساب وتجي على موعد؟",
+      "titleEn": "Why businesses switch to Mawid",
+      "cards": [
+        {
+          "problemAr": "راحت عليك حجوزات بسبب رسايل ما شفتها",
+          "problemEn": "Lost bookings from missed WhatsApp messages",
+          "solutionAr": "موعد بيرد تلقائي ويحجز بدالك",
+          "solutionEn": "Mawid confirms automatically, no replies needed"
+        },
+        {
+          "problemAr": "زبائن ما جوا وكرسي فاضي يخسّرك فلوس",
+          "problemEn": "No-shows drain your revenue daily",
+          "solutionAr": "تذكيرات واتساب قبل 24 ساعة و2 ساعة",
+          "solutionEn": "Automatic reminders 24h and 2h before every appointment"
+        },
+        {
+          "problemAr": "ما بتعرف مين شاغل وقته ومين فاضي",
+          "problemEn": "No visibility into team availability",
+          "solutionAr": "جدول موحد لكل الفريق، واضح ومرتب",
+          "solutionEn": "One unified calendar for your whole team"
+        },
+        {
+          "problemAr": "بتضيع ساعات كل يوم على رسايل الحجز",
+          "problemEn": "Hours wasted daily on booking messages",
+          "solutionAr": "رابط واحد، الزبون يحجز لحاله",
+          "solutionEn": "One link — customers book themselves, anytime"
+        }
+      ]
+    },
+    "features": {
+      "titleAr": "كل اللي محتاجه بمكان واحد",
+      "titleEn": "Everything you need, in one place",
+      "items": [
+        {
+          "titleAr": "صفحة حجز خاصة فيك",
+          "titleEn": "Your own booking page",
+          "descAr": "mawid.app/اسم-صالونك — الزبون يحجز بدون تطبيق أو حساب",
+          "descEn": "mawid.app/your-salon — customers book without any app or account"
+        },
+        {
+          "titleAr": "تأكيدات وتذكيرات واتساب",
+          "titleEn": "WhatsApp confirmations & reminders",
+          "descAr": "كل حجز بيجي معه تأكيد فوري وتذكيرين تلقائيين",
+          "descEn": "Every booking gets an instant confirmation and two automatic reminders"
+        },
+        {
+          "titleAr": "إدارة الفريق والمواعيد",
+          "titleEn": "Team & schedule management",
+          "descAr": "كل موظف عنده رابطه وجدوله الخاص",
+          "descEn": "Each staff member has their own link and schedule"
+        },
+        {
+          "titleAr": "تقويم وحجوزات walk-in",
+          "titleEn": "Calendar & walk-in bookings",
+          "descAr": "أضف زبائن جاوا من دون موعد بضغطة واحدة",
+          "descEn": "Add walk-in customers with one tap"
+        },
+        {
+          "titleAr": "عربي وإنجليزي",
+          "titleEn": "Arabic & English",
+          "descAr": "الواجهة بالعربي، والزبون يختار لغته",
+          "descEn": "Arabic-first interface, customers choose their language"
+        },
+        {
+          "titleAr": "داشبورد موبايل",
+          "titleEn": "Mobile dashboard",
+          "descAr": "شيل شغلك من تليفونك — بدون لابتوب",
+          "descEn": "Run your business from your phone — no laptop needed"
+        }
+      ]
+    },
+    "trust": {
+      "titleAr": "موعد ما بيخذل",
+      "titleEn": "Mawid doesn't let you down",
+      "points": [
+        {
+          "titleAr": "ما في حجز مزدوج",
+          "titleEn": "Zero double-bookings",
+          "desc": "الخوارزمية بتمنع أي تعارض في المواعيد تلقائياً"
+        },
+        {
+          "titleAr": "تذكيرات مضمونة",
+          "titleEn": "Guaranteed reminders",
+          "desc": "كل تذكير واتساب منتتبّع — بنعرف إذا وصل"
+        },
+        {
+          "titleAr": "بياناتك خاصة",
+          "titleEn": "Your data is private",
+          "desc": "معلومات زبائنك ما بتشاركها مع حدا أبداً"
+        },
+        {
+          "titleAr": "متاح 24/7",
+          "titleEn": "Always available",
+          "desc": "الزبائن يحجزوا بأي وقت — حتى لما إنت نايم"
+        }
+      ]
+    },
+    "screenshots": {
+      "titleAr": "شوف موعد من جوا",
+      "titleEn": "See Mawid from the inside",
+      "mockups": {
+        "bookingPage": {
+          "button": "اختر وقتك",
+          "captionAr": "صفحة الحجز العامة",
+          "captionEn": "Public booking page"
+        },
+        "dashboard": {
+          "captionAr": "تقويم لوحة التحكم",
+          "captionEn": "Owner dashboard calendar"
+        },
+        "whatsapp": {
+          "message": "أهلاً ريتا، تم تأكيد حجزك لخدمة Hair Color يوم الثلاثاء 24 آذار الساعة 3:00 مع ريتا خليل.",
+          "captionAr": "رسالة تأكيد واتساب",
+          "captionEn": "WhatsApp confirmation"
+        }
+      }
+    },
+    "testimonials": {
+      "titleAr": "شو قالوا عنا",
+      "titleEn": "What they say",
+      "items": [
+        {
+          "quoteAr": "ما عدت أرد على رسايل الحجز. الزبائن يحجزوا لحالهم والتذكيرات بتروح تلقائي.",
+          "quoteEn": "I no longer reply to booking messages. Customers book themselves and reminders go automatically.",
+          "name": "مايا ر.",
+          "business": "صاحبة صالون — بيروت"
+        },
+        {
+          "quoteAr": "الحجوزات المتأخرة والغيابات انخفضت بشكل واضح بعد ما بدأنا نستخدم موعد.",
+          "quoteEn": "Late bookings and no-shows dropped noticeably after we started using Mawid.",
+          "name": "كريم م.",
+          "business": "صالون حلاقة — المتن"
+        },
+        {
+          "quoteAr": "بسيط، عربي، وشغّال على تليفوني. هيك كنت محتاج.",
+          "quoteEn": "Simple, Arabic, and works on my phone. That's exactly what I needed.",
+          "name": "لارا ك.",
+          "business": "مركز تجميل — أشرفية"
+        }
+      ],
+      "disclaimer": "Testimonials represent early user feedback during beta testing."
+    },
+    "pricing": {
+      "titleAr": "أسعار واضحة، بدون مفاجآت",
+      "titleEn": "Clear pricing, no surprises",
+      "subtitleAr": "ابدأ مجاناً، ادفع بس لما تكون جاهز",
+      "subtitleEn": "Start free, pay only when you're ready",
+      "cta": "ابدأ مجاناً",
+      "tiers": [
+        {
+          "badge": "للفرد",
+          "badgeAlt": "Solo",
+          "lbp": "≈ 2,600,000 ل.ل.",
+          "features": ["عضو واحد في الفريق", "حجوزات غير محدودة", "صفحة حجز خاصة", "تأكيدات واتساب", "بروفايلات الزبائن"]
+        },
+        {
+          "badge": "الأكثر طلباً",
+          "lbp": "≈ 5,300,000 ل.ل.",
+          "features": ["8 أعضاء في الفريق", "حجوزات غير محدودة", "دومين خاص", "بطاقات ولاء وقسائم", "حملات واتساب", "تقارير أسبوعية"]
+        },
+        {
+          "badge": "للعيادات والسبا",
+          "badgeAlt": "Clinics & Spas",
+          "lbp": "≈ 10,600,000 ل.ل.",
+          "features": ["فريق غير محدود", "3 فروع", "نماذج استقبال طبية", "تقارير متقدمة", "onboarding احترافي"]
+        }
+      ],
+      "noteAr": "كل الباقات تبدأ بـ 14 يوم مجاناً. ما في كريدت كارد مطلوب.",
+      "noteEn": "All plans start with a 14-day free trial. No credit card required."
+    },
+    "faq": {
+      "titleAr": "أسئلة شايعة",
+      "titleEn": "Frequently asked questions",
+      "items": [
+        {
+          "questionAr": "كيف ابدأ؟",
+          "questionEn": "How fast can I get started?",
+          "answerAr": "بتسجل، بتضيف خدماتك وأوقات عملك، وبتشارك رابط الحجز — كل هيدا بأقل من 30 دقيقة.",
+          "answerEn": "Sign up, add your services and hours, share your booking link — all in under 30 minutes."
+        },
+        {
+          "questionAr": "الزبائن لازم يحملوا تطبيق؟",
+          "questionEn": "Do customers need an app?",
+          "answerAr": "لا. الزبون بيفتح الرابط من أي متصفح على تليفونه ويحجز مباشرة.",
+          "answerEn": "No. Customers open the link in any phone browser and book directly. No download ever."
+        },
+        {
+          "questionAr": "كيف بتشتغل التذكيرات؟",
+          "questionEn": "How do WhatsApp reminders work?",
+          "answerAr": "موعد بيبعت تذكير واتساب قبل 24 ساعة وقبل ساعتين من كل موعد تلقائياً.",
+          "answerEn": "Mawid sends a WhatsApp reminder 24 hours and 2 hours before every appointment automatically."
+        },
+        {
+          "questionAr": "فيني أدير أكثر من موظف؟",
+          "questionEn": "Can I manage multiple staff?",
+          "answerAr": "أيه. كل موظف عنده جدوله الخاص ورابط حجز خاص فيه.",
+          "answerEn": "Yes. Each staff member has their own schedule and their own booking link."
+        },
+        {
+          "questionAr": "موعد بدعم العربي والإنجليزي؟",
+          "questionEn": "Does Mawid support Arabic and English?",
+          "answerAr": "أيه، موعد عربي أولاً — بس الزبائن يقدروا يختاروا الإنجليزي إذا بدهم.",
+          "answerEn": "Yes, Mawid is Arabic-first — but customers can switch to English anytime."
+        },
+        {
+          "questionAr": "فيني أوقف الاشتراك؟",
+          "questionEn": "Can I cancel anytime?",
+          "answerAr": "أيه، بتقدر توقف بأي وقت بدون أي التزام أو رسوم إلغاء.",
+          "answerEn": "Yes, cancel anytime with no commitment or cancellation fees."
+        }
+      ]
+    },
+    "finalCta": {
+      "titleAr": "جاهز تاخد صالونك للمستوى الجاي؟",
+      "titleEn": "Ready to take your salon to the next level?",
+      "bodyAr": "ابدأ مجاناً اليوم. لا كريدت كارد، لا التزامات.",
+      "bodyEn": "Start free today. No credit card, no commitments.",
+      "primaryCta": "ابدأ مجاناً",
+      "secondaryCta": "شوف الديمو",
+      "note": "14 يوم مجاناً · بدون كريدت كارد · بتلغي بأي وقت"
+    },
+    "footer": {
+      "taglineAr": "حجوزاتك، بالطريقة الصح",
+      "taglineEn": "Your bookings, done right",
+      "groups": {
+        "product": {
+          "heading": "المنتج",
+          "headingEn": "Product",
+          "links": ["المميزات", "الأسعار", "كيف يشتغل", "أسئلة شايعة"],
+          "linksEn": ["Features", "Pricing", "How it works", "FAQ"]
+        },
+        "company": {
+          "heading": "الشركة",
+          "headingEn": "Company",
+          "links": ["عن موعد", "المدونة", "تواصل معنا", "وظائف"],
+          "linksEn": ["About", "Blog", "Contact", "Careers"]
+        },
+        "legal": {
+          "heading": "قانوني",
+          "headingEn": "Legal",
+          "links": ["سياسة الخصوصية", "شروط الاستخدام", "سياسة الكوكيز"],
+          "linksEn": ["Privacy Policy", "Terms of Service", "Cookie Policy"]
+        }
+      },
+      "copyright": "© 2025 Mawid. All rights reserved."
+    }
+  }
+}
